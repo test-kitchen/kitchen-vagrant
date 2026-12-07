@@ -6,6 +6,13 @@
 * Drop CHEF_LICENSE env vars from integration CI; add Cinc gem canary ([#534](https://github.com/test-kitchen/kitchen-vagrant/pull/534)) ([3d164d0](https://github.com/test-kitchen/kitchen-vagrant/commit/3d164d0))
 * Remove dependabot config in favor of renovate ([#535](https://github.com/test-kitchen/kitchen-vagrant/pull/535)) ([0a402cb](https://github.com/test-kitchen/kitchen-vagrant/commit/0a402cb))
 
+## [2.4.2](https://github.com/test-kitchen/kitchen-vagrant/compare/v2.4.1...v2.4.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([12fa62b](https://github.com/test-kitchen/kitchen-vagrant/commit/12fa62b9f3c41355aeebb4c91a403fcfae5ce6a0))
+
 ## [2.4.1](https://github.com/test-kitchen/kitchen-vagrant/compare/v2.4.0...v2.4.1) (2026-08-30)
 
 
