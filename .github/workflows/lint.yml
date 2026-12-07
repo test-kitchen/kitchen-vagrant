@@ -7,15 +7,17 @@ name: 'Lint, Unit & Integration Tests'
 jobs:
   lint-unit:
     uses: test-kitchen/.github/.github/workflows/lint-unit.yml@main
+    with:
+      ruby_versions: '["3.4", "4.0"]'
 
   integration:
     runs-on: ubuntu-latest
     needs: lint-unit
-    name: Kitchen Test ${{ matrix.os }}
+    name: Kitchen Test ${{ matrix.os }} / Ruby ${{ matrix.ruby }}
     strategy:
       fail-fast: false
       matrix:
-        ruby: ["3.4"]
+        ruby: ["3.4", "4.0"]
         os: ["almalinux-9", "ubuntu-2404"]
 
     steps:
