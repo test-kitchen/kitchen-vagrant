@@ -13,7 +13,7 @@ jobs:
   integration:
     runs-on: ubuntu-latest
     needs: lint-unit
-    name: Kitchen Test ${{ matrix.os }}${{ matrix.ruby == '4.0' && ' / Ruby 4.0' || '' }}
+    name: Kitchen Test ${{ matrix.os }} / Ruby ${{ matrix.ruby }}
     strategy:
       fail-fast: false
       matrix:
